@@ -1,0 +1,14 @@
+{
+  "status": "shutdown",
+  "cycles": 4,
+  "uptime_secs": 3653.185109615326,
+  "total_trades": 2,
+  "completed": 1,
+  "pending": 1,
+  "wins": 1,
+  "losses": 0,
+  "win_rate": 100.0,
+  "total_pnl": 0.0947,
+  "total_wagered": 17.59,
+  "_saved_at": "2026-02-22T22:48:35Z"
+}
